@@ -36,7 +36,6 @@
 
 - 🎓 Computer Science student specializing in **Cybersecurity**
 - ☁️ **AWS Certified Cloud Practitioner (CLF-C02)**
-- 📘 *Currently Preparing:* **AWS Solutions Architect Associate (SAA-C03)**
 - 🎯 Actively preparing for **Software Development Engineer (SDE)** roles
 - 🌱 Continuous learner — code by day, CTFs by night
 - ⚡ Currently exploring **Web3, Blockchain & System Design**
